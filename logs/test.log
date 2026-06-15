@@ -1,0 +1,223 @@
+14:44:02.459 [main] INFO  listeners.TestListener - Test Suite Started!!!
+14:44:02.499 [main] INFO  listeners.TestListener - Started!!!loginTest
+14:44:04.175 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+14:44:04.175 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+14:44:04.176 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+14:44:04.945 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+14:44:04.946 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 09:14:04 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+14:44:05.024 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE0ODQ0LCJleHAiOjE3ODE1MTg0NDR9.NJrVdffHruaQEjNRHHB4Maw5aR9jRj8aYclI8V6yKC0",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+14:44:05.122 [main] ERROR listeners.TestListener - Failed!!!loginTest
+14:44:05.128 [main] INFO  listeners.TestListener - Test Suite Completed!!!
+15:01:31.051 [main] INFO  listeners.TestListener - Test Suite Started!!!
+15:01:31.107 [main] INFO  listeners.TestListener - Started!!!loginTest
+15:01:32.984 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+15:01:32.985 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+15:01:32.985 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+15:01:33.631 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+15:01:33.632 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 09:31:33 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+15:01:33.679 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE1ODkzLCJleHAiOjE3ODE1MTk0OTN9.EOBelnqMNT-m_UaA_qFUiQis46d2aQd-XT8FxSFpRo0",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+15:01:33.754 [main] INFO  listeners.TestListener - Test Suite Completed!!!
+15:10:44.612 [main] INFO  listeners.TestListener - Test Suite Started!!!
+15:10:44.691 [main] INFO  listeners.TestListener - Started!!!loginTest
+15:10:46.609 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+15:10:46.609 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+15:10:46.611 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+15:10:47.389 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+15:10:47.390 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 09:40:47 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+15:10:47.527 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE2NDQ3LCJleHAiOjE3ODE1MjAwNDd9.lExIWtJIRBQlKW8qtpq7GJlLOpNJokHSs98S_ewhq_I",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+15:10:47.662 [main] INFO  listeners.TestListener - Test Suite Completed!!!
+15:15:31.450 [main] INFO  listeners.TestListener - Test Suite Started!!!
+15:15:31.513 [main] INFO  listeners.TestListener - Started!!!loginTest
+15:15:34.078 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+15:15:34.078 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+15:15:34.079 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+15:15:35.230 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+15:15:35.230 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 09:45:35 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+15:15:35.289 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE2NzM1LCJleHAiOjE3ODE1MjAzMzV9.gXfh2lwzu_Mrz25PXHuwEo2e4TCAuU6bDGG2qjT6URE",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+15:15:35.482 [main] INFO  listeners.TestListener - Test Suite Completed!!!
+15:34:40.127 [main] INFO  listeners.TestListener - Test Suite Started!!!
+15:34:40.204 [main] INFO  listeners.TestListener - Started!!!loginTest
+15:34:42.259 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+15:34:42.260 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+15:34:42.265 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+15:34:43.018 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+15:34:43.019 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 10:04:43 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+15:34:43.086 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE3ODgzLCJleHAiOjE3ODE1MjE0ODN9.c3l0iDhIO8msRz3OMFM8C-hfLF4j5gsifPHJo5LHcXQ",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+15:34:43.176 [main] INFO  listeners.TestListener - Test Suite Completed!!!
+15:36:39.696 [main] INFO  listeners.TestListener - Test Suite Started!!!
+15:36:39.755 [main] INFO  listeners.TestListener - Started!!!loginTest
+15:36:41.838 [main] INFO  filters.LoggingFilter - BASE URI:http://64.227.160.186:8080
+15:36:41.839 [main] INFO  filters.LoggingFilter - Request Header:Accept=*/*
+Content-Type=application/json
+15:36:41.839 [main] INFO  filters.LoggingFilter - Request Payload:{"username":"restapi123","password":"restapi123"}
+15:36:42.839 [main] INFO  filters.LoggingFilter - STATUS CODE:200
+15:36:42.839 [main] INFO  filters.LoggingFilter - Response Header:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Mon, 15 Jun 2026 10:06:42 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+15:36:42.894 [main] INFO  filters.LoggingFilter - Request Payload:{
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyZXN0YXBpMTIzIiwiaWF0IjoxNzgxNTE4MDAyLCJleHAiOjE3ODE1MjE2MDJ9.un6ovAheqdpvOoyeGRnoWzvE-mnx7ZC-9EmDtR1A9l8",
+    "type": "Bearer",
+    "id": 5457,
+    "username": "restapi123",
+    "email": "restassured123@gmail.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
+15:36:43.029 [main] INFO  listeners.TestListener - Test Suite Completed!!!
